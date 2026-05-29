@@ -13,8 +13,7 @@ I enjoy solving real engineering problems involving architecture, performance op
   <summary>More about me</summary>
 
 - Building scalable SaaS and business systems
-- Interested in system design, AI integrations, and high-performance applications
-- Currently exploring distributed systems and event-driven architecture
+- Interested in system design, AI integrations, and high-performance application
 
 </details>
 
